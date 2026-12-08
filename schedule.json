@@ -1,0 +1,4048 @@
+{
+ "courses": [
+  {
+   "course": 1,
+   "groups": [
+    {
+     "id": "1-1",
+     "name": "38.03.01 Экономика - А",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Саидов Б.Ш.",
+       "room": "65",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Информатика",
+       "type": "LECTURE",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "61",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Введение в специальность",
+       "type": "LECTURE",
+       "teacher": "Саидова Т.С.",
+       "room": "65",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Информатика",
+       "type": "LAB",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "26",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История России",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Саидов Б.Ш.",
+       "room": "67",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Русский язык и культура речи",
+       "type": "PRACTICE",
+       "teacher": "Лысых И.А.",
+       "room": "54",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История экономической науки",
+       "type": "LECTURE",
+       "teacher": "Джураев М.А.",
+       "room": "61",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "История экономической науки",
+       "type": "PRACTICE",
+       "teacher": "Атаева Т.К.",
+       "room": "61",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "История России",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева Р.",
+       "room": "54",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "65",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Родной язык и культура речи",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева З.Ф.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Введение в специальность",
+       "type": "PRACTICE",
+       "teacher": "Саидова Т.С.",
+       "room": "61",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Информатика",
+       "type": "PRACTICE",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "27",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Иностранный язык в сфере повседневной коммуникации",
+       "type": "PRACTICE",
+       "teacher": "Бердова А.Э.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "Ст.",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Русский язык",
+       "type": "OTHER",
+       "teacher": "Сафронова И.М / Холова Р.П.",
+       "room": "51",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "1-2",
+     "name": "22.03.02 Металлургия - А",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Информатика",
+       "type": "LECTURE",
+       "teacher": "Норкулов Х.О.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Химия",
+       "type": "LECTURE",
+       "teacher": "Хакимова Д.К.",
+       "room": "44",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Инженерная и компьютерная графика",
+       "type": "LAB",
+       "teacher": "Неъматов М.Г.",
+       "room": "23",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Иностранный язык в сфере повседневной коммуникации",
+       "type": "PRACTICE",
+       "teacher": "Бердова А.Э.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История России",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Русский язык как иностранный",
+       "type": "PRACTICE",
+       "teacher": "Лысых И.А.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Родной язык и культура речи",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева З.Ф.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Сайфуллозода З",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Химия",
+       "type": "PRACTICE",
+       "teacher": "Хакимова Д.К.",
+       "room": "27",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "15",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Химия",
+       "type": "LAB",
+       "teacher": "Хакимова Д.К.",
+       "room": "63",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Русский язык",
+       "type": "OTHER",
+       "teacher": "Сафронова И.М. / Холова Р.П",
+       "room": "23",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Информатика",
+       "type": "PRACTICE",
+       "teacher": "Норкулов Х.О.",
+       "room": "26",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "История России",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева Р.",
+       "room": "54",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Информатика",
+       "type": "LAB",
+       "teacher": "Норкулов Х.О.",
+       "room": "26",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Сайфуллозода З",
+       "room": "61",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Инженерная и компьютерная графика",
+       "type": "PRACTICE",
+       "teacher": "Неъматов М.Г.",
+       "room": "библ",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "1-3",
+     "name": "22.03.02 Металлургия - Б",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Информатика",
+       "type": "LECTURE",
+       "teacher": "Норкулов Х.О.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Химия",
+       "type": "LECTURE",
+       "teacher": "Хакимова Д.К.",
+       "room": "44",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Информатика",
+       "type": "LAB",
+       "teacher": "Норкулов Х.О.",
+       "room": "26",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Русский язык как иностранный",
+       "type": "PRACTICE",
+       "teacher": "Лысых И.А.",
+       "room": "54",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История России",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Инженерная и компьютерная графика",
+       "type": "PRACTICE",
+       "teacher": "Неъматов М.Г.",
+       "room": "библ",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Химия",
+       "type": "LAB",
+       "teacher": "Хакимова Д.К.",
+       "room": "63",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Сайфуллозода З",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Информатика",
+       "type": "PRACTICE",
+       "teacher": "Норкулов Х.О.",
+       "room": "26",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Инженерная и компьютерная графика",
+       "type": "LAB",
+       "teacher": "Неъматов М.Г.",
+       "room": "библ",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "12",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Русский язык",
+       "type": "OTHER",
+       "teacher": "Сафронова И.М. / Холова Р.П",
+       "room": "23",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Химия",
+       "type": "PRACTICE",
+       "teacher": "Хакимова Д.К.",
+       "room": "63",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Сайфуллозода З",
+       "room": "67",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "История России",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева Р.",
+       "room": "54",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Родной язык и культура речи",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева З.Ф.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Иностранный язык в сфере повседневной коммуникации",
+       "type": "PRACTICE",
+       "teacher": "Бердова А.Э.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "1-4",
+     "name": "22.03.02 Металлургия - В",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Информатика",
+       "type": "LECTURE",
+       "teacher": "Норкулов Х.О.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Химия",
+       "type": "LECTURE",
+       "teacher": "Хакимова Д.К.",
+       "room": "44",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Химия",
+       "type": "LAB",
+       "teacher": "Мирзоева Б.М.",
+       "room": "63",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Инженерная и компьютерная графика",
+       "type": "PRACTICE",
+       "teacher": "Неъматов М.Г.",
+       "room": "библ.",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История России",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "История России",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева Р.",
+       "room": "54",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Информатика",
+       "type": "PRACTICE",
+       "teacher": "Норкулов Х.О.",
+       "room": "26",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Сайфуллозода З",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Химия",
+       "type": "PRACTICE",
+       "teacher": "Мирзоева Б.М.",
+       "room": "63",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Информатика",
+       "type": "LAB",
+       "teacher": "Норкулов Х.О.",
+       "room": "26",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Инженерная и компьютерная графика",
+       "type": "LAB",
+       "teacher": "Неъматов М.Г.",
+       "room": "библ",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "15",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Сайфуллозода З",
+       "room": "12",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Иностранный язык в сфере повседневной коммуникации",
+       "type": "PRACTICE",
+       "teacher": "Бердова А.Э.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Родной язык и культура речи",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева З.Ф.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Русский язык как иностранный",
+       "type": "PRACTICE",
+       "teacher": "Лысых И.А.",
+       "room": "54",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Русский язык",
+       "type": "OTHER",
+       "teacher": "Сафронова И.М / Холова Р.П.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "1-5",
+     "name": "09.03.01 Информатика - А",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Амонкулов Х.Г.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Вычислительная машины, сети и системы",
+       "type": "LECTURE",
+       "teacher": "Мусоев Х.З.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Вычислительная машины, сети и системы",
+       "type": "PRACTICE",
+       "teacher": "Адамчук Р.Ф.",
+       "room": "23",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История России",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Иностранный язык в сфере повседневной коммуникации",
+       "type": "PRACTICE",
+       "teacher": "Бердова А.Э.",
+       "room": "41",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы алгоритмизации и программирования",
+       "type": "LECTURE",
+       "teacher": "Мирзоев С.",
+       "room": "55",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы алгоритмизации и программирования",
+       "type": "LAB",
+       "teacher": "Мирзоев С",
+       "room": "23",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История России",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева Р.",
+       "room": "54",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Родной язык и культура речи",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева З.Ф.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Русский язык как иностранный",
+       "type": "PRACTICE",
+       "teacher": "Лысых И.А.",
+       "room": "65",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Введение в специальность",
+       "type": "LAB",
+       "teacher": "Хакдодов А.М.",
+       "room": "23",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Введение в специальность",
+       "type": "PRACTICE",
+       "teacher": "Хакдодов А.М.",
+       "room": "23",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Амонкулов Х.Г.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Русский язык",
+       "type": "OTHER",
+       "teacher": "Сафронова И.М. / Холова Р.П",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Вычислительная машины, сети и системы",
+       "type": "LAB",
+       "teacher": "Мусоев Х.З.",
+       "room": "24",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "14",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы алгоритмизации и программирования",
+       "type": "PRACTICE",
+       "teacher": "Боймуродова М.",
+       "room": "23",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "1-6",
+     "name": "09.03.01 Информатика - Б",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Амонкулов Х.Г.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Вычислительная машины, сети и системы",
+       "type": "LECTURE",
+       "teacher": "Мусоев Х.З.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Вычислительная машины, сети и системы",
+       "type": "LAB",
+       "teacher": "Мусоев Х.З.",
+       "room": "24",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "41",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История России",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Введение в специальность",
+       "type": "LAB",
+       "teacher": "Хакдодов А.М.",
+       "room": "23",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Основы алгоритмизации и программирования",
+       "type": "LAB",
+       "teacher": "Мирзоев С.",
+       "room": "26",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы алгоритмизации и программирования",
+       "type": "LECTURE",
+       "teacher": "Мирзоев С.",
+       "room": "55",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Введение в специальность",
+       "type": "PRACTICE",
+       "teacher": "Хакдодов А.М.",
+       "room": "12",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Родной язык и культура речи",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева З.Ф.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Иностранный язык в сфере повседневной коммуникации",
+       "type": "PRACTICE",
+       "teacher": "Бердова А.Э.",
+       "room": "65",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Амонкулов Х.Г.",
+       "room": "61",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История России",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева Р.",
+       "room": "54",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Основы алгоритмизации и программирования",
+       "type": "PRACTICE",
+       "teacher": "Боймуродова М.",
+       "room": "23",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Русский язык",
+       "type": "OTHER",
+       "teacher": "Сафронова И.М. / Холова Р.П",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Вычислительная машины, сети и системы",
+       "type": "PRACTICE",
+       "teacher": "Адамчук Р.Ф.",
+       "room": "42",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Русский язык как иностранный",
+       "type": "PRACTICE",
+       "teacher": "Лысых И.А.",
+       "room": "54",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "1-7",
+     "name": "09.03.01 Информатика - В",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Амонкулов Х.Г.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Вычислительная машины, сети и системы",
+       "type": "LECTURE",
+       "teacher": "Мусоев Х.З.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Родной язык и культура речи",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева З.Ф.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История России",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Вычислительная машины, сети и системы",
+       "type": "LAB",
+       "teacher": "Мусоев Х.З.",
+       "room": "26",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Введение в специальность",
+       "type": "LAB",
+       "teacher": "Хакдодов А.М.",
+       "room": "61",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы алгоритмизации и программирования",
+       "type": "LECTURE",
+       "teacher": "Мирзоев С.",
+       "room": "55",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "15",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Введение в специальность",
+       "type": "PRACTICE",
+       "teacher": "Хакдодов А.М.",
+       "room": "23",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы алгоритмизации и программирования",
+       "type": "LAB",
+       "teacher": "Мирзоев С.",
+       "room": "23",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "История России",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева Р.",
+       "room": "54",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Иностранный язык в сфере повседневной коммуникации",
+       "type": "PRACTICE",
+       "teacher": "Бердова А.Э.",
+       "room": "51",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Русский язык как иностранный",
+       "type": "PRACTICE",
+       "teacher": "Лысых И.А.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Вычислительная машины, сети и системы",
+       "type": "PRACTICE",
+       "teacher": "Адамчук Р.Ф.",
+       "room": "26",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Русский язык",
+       "type": "OTHER",
+       "teacher": "Сафронова И.М. / Холова Р.П",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы алгоритмизации и программирования",
+       "type": "PRACTICE",
+       "teacher": "Боймуродова М.",
+       "room": "23",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Амонкулов Х.Г.",
+       "room": "15",
+       "week": "ALL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "course": 2,
+   "groups": [
+    {
+     "id": "2-1",
+     "name": "38.03.01 Экономика - А",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История Таджикистана",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Философия",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Иностранный язык в профессиональной коммуникции",
+       "type": "PRACTICE",
+       "teacher": "Зоиров М.С.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "История Таджикистана",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "61",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Философия",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "61",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Саидов Б.Ш.",
+       "room": "65",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Менеджмент",
+       "type": "PRACTICE",
+       "teacher": "Мухаммадиев С.",
+       "room": "65",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "67",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Макроэкономика",
+       "type": "LECTURE",
+       "teacher": "Каримова З.М.",
+       "room": "65",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Макроэкономика",
+       "type": "PRACTICE",
+       "teacher": "Каримова З.М.",
+       "room": "67",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Менеджмент",
+       "type": "LECTURE",
+       "teacher": "Мухаммадиев С.",
+       "room": "67",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Теория отраслевых рынков",
+       "type": "LECTURE",
+       "teacher": "Абдуллаева М.Г.",
+       "room": "61",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Теория отраслевых рынков",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева М.Г.",
+       "room": "65",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Саидов Б.Ш.",
+       "room": "65",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Информационные технологии в экономике",
+       "type": "LECTURE",
+       "teacher": "Бакиев С.З.",
+       "room": "26",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "26",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Информационные технологии в экономике",
+       "type": "PRACTICE",
+       "teacher": "Бакиев С.З.",
+       "room": "26",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Информационные технологии в экономике",
+       "type": "LAB",
+       "teacher": "Бакиев С.З.",
+       "room": "26",
+       "week": "DENOMINATOR"
+      }
+     ]
+    },
+    {
+     "id": "2-2",
+     "name": "22.03.02 Металлургия - А",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История Таджикистана",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Философия",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Сайфуллозода З.",
+       "room": "15",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "14",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Физическая химия",
+       "type": "LECTURE",
+       "teacher": "Табаров Ф.С.",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Химия",
+       "type": "PRACTICE",
+       "teacher": "Мирзоева Б.М.",
+       "room": "63",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История Таджикистана",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "67",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Философия",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "67",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Физическая химия",
+       "type": "LAB",
+       "teacher": "Табаров Ф.С.",
+       "room": "53",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Физическая химия",
+       "type": "PRACTICE",
+       "teacher": "Табаров Ф.С.",
+       "room": "53",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Иностранный язык в профессиональной коммуникции",
+       "type": "PRACTICE",
+       "teacher": "Зоиров М.С.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Физика",
+       "type": "LECTURE",
+       "teacher": "Табаров Ф.С.",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Физика",
+       "type": "LAB",
+       "teacher": "Табаров Ф.С.",
+       "room": "46",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Физика",
+       "type": "PRACTICE",
+       "teacher": "Табаров Ф.С.",
+       "room": "46",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Сайфуллозода З.",
+       "room": "14",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Химия",
+       "type": "LECTURE",
+       "teacher": "Хакимова Д.К.",
+       "room": "44",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Химия",
+       "type": "LAB",
+       "teacher": "Мирзоева Б.М.",
+       "room": "15",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "Ст",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "2-3",
+     "name": "22.03.02 Металлургия - Б",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История Таджикистана",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Философия",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Сайфуллозода З.",
+       "room": "15",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Физическая химия",
+       "type": "LECTURE",
+       "teacher": "Табаров Ф.С.",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Химия",
+       "type": "PRACTICE",
+       "teacher": "Хакимова Д.К.",
+       "room": "15",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Иностранный язык в профессиональной коммуникции",
+       "type": "PRACTICE",
+       "teacher": "Зоиров М.С.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Физическая химия",
+       "type": "LAB",
+       "teacher": "Табаров Ф.С.",
+       "room": "53",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Физическая химия",
+       "type": "PRACTICE",
+       "teacher": "Табаров Ф.С.",
+       "room": "53",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Сайфуллозода З.",
+       "room": "15",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "15",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Физика",
+       "type": "LECTURE",
+       "teacher": "Табаров Ф.С.",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "История Таджикистана",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "41",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Философия",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "41",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физика",
+       "type": "LAB",
+       "teacher": "Табаров Ф.С.",
+       "room": "46",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физика",
+       "type": "PRACTICE",
+       "teacher": "Табаров Ф.С.",
+       "room": "46",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Химия",
+       "type": "LECTURE",
+       "teacher": "Хакимова Д.К.",
+       "room": "44",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Химия",
+       "type": "LAB",
+       "teacher": "Хакимова Д.К.",
+       "room": "63",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "Ст",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "2-4",
+     "name": "09.03.01 Информатика - А",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История Таджикистана",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Философия",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Методология разработки программного обеспечения",
+       "type": "LECTURE",
+       "teacher": "Боймуродова М.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Базы данных",
+       "type": "LECTURE",
+       "teacher": "Исмоилова Р.М.",
+       "room": "66",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "44",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Методология разработки ПО",
+       "type": "LAB",
+       "teacher": "Боймуродова М.",
+       "room": "24",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Методология разработки ПО",
+       "type": "PRACTICE",
+       "teacher": "Боймуродова М.",
+       "room": "24",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Базы данных",
+       "type": "LAB",
+       "teacher": "Исмоилова Р.М.",
+       "room": "23",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Базы данных",
+       "type": "PRACTICE",
+       "teacher": "Исмоилова Р.М.",
+       "room": "26",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Иностранный язык в профессиональной коммуникции",
+       "type": "PRACTICE",
+       "teacher": "Зоиров М.С.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы программирования на Java",
+       "type": "LAB",
+       "teacher": "Соколовская О.В.",
+       "room": "42",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы программирования на Java",
+       "type": "PRACTICE",
+       "teacher": "Соколовская О.В.",
+       "room": "42",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Саидов Б.Ш.",
+       "room": "15",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы программирования на Java",
+       "type": "LECTURE",
+       "teacher": "Соколовская О.В.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Саидов Ш.А.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "История Таджикистана",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "54",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Философия",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "54",
+       "week": "DENOMINATOR"
+      }
+     ]
+    },
+    {
+     "id": "2-5",
+     "name": "09.03.01 Информатика - Б",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История Таджикистана",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Философия",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Методология разработки программного обеспечения",
+       "type": "LECTURE",
+       "teacher": "Боймуродова М.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Базы данных",
+       "type": "LECTURE",
+       "teacher": "Исмоилова Р.М.",
+       "room": "66",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Методология разработки ПО",
+       "type": "PRACTICE",
+       "teacher": "Боймуродова М.",
+       "room": "23",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Методология разработки ПО",
+       "type": "LAB",
+       "teacher": "Боймуродова М.",
+       "room": "23",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Базы данных",
+       "type": "PRACTICE",
+       "teacher": "Исмоилова Р.М.",
+       "room": "42",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Иностранный язык в профессиональной коммуникции",
+       "type": "PRACTICE",
+       "teacher": "Зоиров М.С.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "История Таджикистана",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "44",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Философия",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "44",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Базы данных",
+       "type": "LAB",
+       "teacher": "Исмоилова Р.М.",
+       "room": "библ",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "библ",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы программирования на Java",
+       "type": "LAB",
+       "teacher": "Соколовская О.В.",
+       "room": "42",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы программирования на Java",
+       "type": "PRACTICE",
+       "teacher": "Соколовская О.В.",
+       "room": "42",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы программирования на Java",
+       "type": "LECTURE",
+       "teacher": "Соколовская О.В.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Саидов Ш.А.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Саидов Б.Ш.",
+       "room": "65",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "2-6",
+     "name": "09.03.01 Информатика - В",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "История Таджикистана",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Философия",
+       "type": "LECTURE",
+       "teacher": "Бахронов А.А.",
+       "room": "Акт.зал",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Методология разработки программного обеспечения",
+       "type": "LECTURE",
+       "teacher": "Боймуродова М.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Базы данных",
+       "type": "LECTURE",
+       "teacher": "Исмоилова Р.М.",
+       "room": "66",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Базы данных",
+       "type": "LAB",
+       "teacher": "Исмоилова Р.М.",
+       "room": "27",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Кураторский час",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "54",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Иностранный язык в профессиональной коммуникции",
+       "type": "PRACTICE",
+       "teacher": "Зоиров М.С.",
+       "room": "52",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "История Таджикистана",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "44",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Философия",
+       "type": "PRACTICE",
+       "teacher": "Бахронов А.А.",
+       "room": "44",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Методология разработки ПО",
+       "type": "LAB",
+       "teacher": "Боймуродова М.",
+       "room": "42",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Методология разработки ПО",
+       "type": "PRACTICE",
+       "teacher": "Боймуродова М.",
+       "room": "42",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Математика",
+       "type": "PRACTICE",
+       "teacher": "Саидов Б.Ш.",
+       "room": "67",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Основы программирования на Java",
+       "type": "LAB",
+       "teacher": "Соколовская О.В.",
+       "room": "42",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Основы программирования на Java",
+       "type": "PRACTICE",
+       "teacher": "Соколовская О.В.",
+       "room": "42",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы программирования на Java",
+       "type": "LECTURE",
+       "teacher": "Соколовская О.В.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математика",
+       "type": "LECTURE",
+       "teacher": "Саидов Ш.А.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Базы данных",
+       "type": "PRACTICE",
+       "teacher": "Исмоилова Р.М.",
+       "room": "42",
+       "week": "ALL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "course": 3,
+   "groups": [
+    {
+     "id": "3-1",
+     "name": "38.03.01 Экономика - А",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Эконометрика",
+       "type": "LECTURE",
+       "teacher": "Юсупов Ф.С.",
+       "room": "42",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы предпринимательства",
+       "type": "PRACTICE",
+       "teacher": "Мухаммадиев С",
+       "room": "67",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Организация и управление производством",
+       "type": "LECTURE",
+       "teacher": "Шадманова М.Х.",
+       "room": "55",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Корпоративные финансы",
+       "type": "LECTURE",
+       "teacher": "Давлатзода Р.",
+       "room": "55",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Организация и управление производством",
+       "type": "PRACTICE",
+       "teacher": "Шадманова М.Х.",
+       "room": "61",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Маркетиннг",
+       "type": "LECTURE",
+       "teacher": "Абдуллаева М.Г.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Практикум \"Презентация проектов\"",
+       "type": "OTHER",
+       "teacher": "Саидова Т.С.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Эконометрика",
+       "type": "PRACTICE",
+       "teacher": "Юсупов Ф.С.",
+       "room": "42",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Финансовый менеджмент",
+       "type": "LECTURE",
+       "teacher": "Разыков Б.Х.",
+       "room": "55",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Основы предпринимательства",
+       "type": "LECTURE",
+       "teacher": "Мухаммадиев С.",
+       "room": "55",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Маркетиннг",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева М.Г.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Корпоративные финансы",
+       "type": "PRACTICE",
+       "teacher": "Давлатзода Р.",
+       "room": "61",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Финансовый менеджмент",
+       "type": "PRACTICE",
+       "teacher": "Разыков Б.Х.",
+       "room": "66",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "3-2",
+     "name": "38.03.01 Экономика - Б",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Эконометрика",
+       "type": "LECTURE",
+       "teacher": "Юсупов Ф.С.",
+       "room": "42",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Эконометрика",
+       "type": "PRACTICE",
+       "teacher": "Юсупов Ф.С.",
+       "room": "42",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Организация и управление производством",
+       "type": "LECTURE",
+       "teacher": "Шадманова М.Х.",
+       "room": "55",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Корпоративные финансы",
+       "type": "LECTURE",
+       "teacher": "Давлатзода Р.",
+       "room": "55",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы предпринимательства",
+       "type": "PRACTICE",
+       "teacher": "Мухаммадиев С",
+       "room": "65",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Маркетиннг",
+       "type": "LECTURE",
+       "teacher": "Абдуллаева М.Г.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Организация и управление производством",
+       "type": "PRACTICE",
+       "teacher": "Шадманова М.Х.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Маркетиннг",
+       "type": "PRACTICE",
+       "teacher": "Абдуллаева М.Г.",
+       "room": "55",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Финансовый менеджмент",
+       "type": "LECTURE",
+       "teacher": "Разыков Б.Х.",
+       "room": "55",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Основы предпринимательства",
+       "type": "LECTURE",
+       "teacher": "Мухаммадиев С.",
+       "room": "55",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Практикум \"Презентация проектов\"",
+       "type": "OTHER",
+       "teacher": "Саидова Т.С.",
+       "room": "67",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Корпоративные финансы",
+       "type": "PRACTICE",
+       "teacher": "Давлатзода Р.",
+       "room": "14",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Финансовый менеджмент",
+       "type": "PRACTICE",
+       "teacher": "Разыков Б.Х.",
+       "room": "66",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "3-3",
+     "name": "22.03.02 Металлургия - А (ТМС)",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Минералогия и теория разделенипя минералов",
+       "type": "LECTURE",
+       "teacher": "Каримзода М.Б.",
+       "room": "14",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Управление качеством",
+       "type": "LECTURE",
+       "teacher": "Файзуллоев У.Н.",
+       "room": "12",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Минералогия и теория разделенипя минералов",
+       "type": "PRACTICE",
+       "teacher": "Каримзода М.Б.",
+       "room": "П2",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Минералогия и теория разделенипя минералов",
+       "type": "PRACTICE",
+       "teacher": "Каримзода М.Б.",
+       "room": "",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Управление качеством",
+       "type": "PRACTICE",
+       "teacher": "Файзуллоев У.Н.",
+       "room": "14",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Подготовительные процессы",
+       "type": "PRACTICE",
+       "teacher": "Азизуллоев Ё.Дж",
+       "room": "14",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Практикум \"Презентация проектов\"",
+       "type": "PRACTICE",
+       "teacher": "Неъматов М.Г.",
+       "room": "41",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Подготовительные процессы",
+       "type": "LAB",
+       "teacher": "Азизуллоев Ё.Дж",
+       "room": "П2",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Промышленные типы руд и месторождения",
+       "type": "PRACTICE",
+       "teacher": "Сафиев А.Х.",
+       "room": "П2",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Подготовительные процессы",
+       "type": "LECTURE",
+       "teacher": "Азизулллоев Ё. Дж.",
+       "room": "14",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Промышленные типы руд и месторождения",
+       "type": "LECTURE",
+       "teacher": "Сафиев А.Х.",
+       "room": "12",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Дуальное обучение",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "3-4",
+     "name": "22.03.02 Металлургия - Б (МЦМ)",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Теплотехника",
+       "type": "LECTURE",
+       "teacher": "Файзуллоев У.Н.",
+       "room": "15",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Основы пирометаллургии",
+       "type": "LECTURE",
+       "teacher": "Саидов С.С.",
+       "room": "12",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Управление качеством",
+       "type": "LECTURE",
+       "teacher": "Файзуллоев У.Н.",
+       "room": "12",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы пирометаллургии",
+       "type": "PRACTICE",
+       "teacher": "Саидов С.С.",
+       "room": "12",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Основы пирометаллургии",
+       "type": "PRACTICE",
+       "teacher": "Саидов С.С.",
+       "room": "",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Практикум \"Презентация проектов\"",
+       "type": "PRACTICE",
+       "teacher": "Неъматов М.Г.",
+       "room": "41",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Основы гидрометаллургии",
+       "type": "PRACTICE",
+       "teacher": "Сафиев А.Х.",
+       "room": "П1",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Управление качеством",
+       "type": "PRACTICE",
+       "teacher": "Файзуллоев У.Н.",
+       "room": "П1",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Основы гидрометаллургии",
+       "type": "LECTURE",
+       "teacher": "Сафиев А.Х.",
+       "room": "П2",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Теплотехника",
+       "type": "LAB",
+       "teacher": "Файзуллоев У.Н.",
+       "room": "41",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Теплотехника",
+       "type": "PRACTICE",
+       "teacher": "Файзуллоев У.Н.",
+       "room": "41",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Подготовительные процессы",
+       "type": "LECTURE",
+       "teacher": "Азизулллоев Ё. Дж.",
+       "room": "14",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Подготовительные процессы",
+       "type": "LAB",
+       "teacher": "Азизулллоев Ё. Дж.",
+       "room": "П1",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Подготовительные процессы",
+       "type": "PRACTICE",
+       "teacher": "Азизулллоев Ё. Дж.",
+       "room": "П1",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Дуальное обучение",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "3-5",
+     "name": "09.03.01 Информатика - А",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Защита информации",
+       "type": "LECTURE",
+       "teacher": "Бакиев С.З.",
+       "room": "44",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Система управления базами данных",
+       "type": "LECTURE",
+       "teacher": "Исмоилова Р.М.",
+       "room": "44",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Имитационное моделирование",
+       "type": "LECTURE",
+       "teacher": "Холова Г.О.",
+       "room": "библ",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Методы тестирования и отладки программного обеспечения",
+       "type": "LECTURE",
+       "teacher": "Джангибеков Дж.",
+       "room": "42",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Экономика предприятия",
+       "type": "LAB",
+       "teacher": "Юсупов Ф.С.",
+       "room": "43",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Имитационное моделирование",
+       "type": "PRACTICE",
+       "teacher": "Холова Г.О.",
+       "room": "27",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Экономика предприятия",
+       "type": "LECTURE",
+       "teacher": "Камалитдинов С.К.",
+       "room": "12",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Система управления базами данных",
+       "type": "PRACTICE",
+       "teacher": "Исмоилова Р.М.",
+       "room": "42",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Экономика предприятия",
+       "type": "PRACTICE",
+       "teacher": "Камалитдинов С.К.",
+       "room": "24",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы теории информации",
+       "type": "LAB",
+       "teacher": "Мусоев Х.З.",
+       "room": "24",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы теории информации",
+       "type": "PRACTICE",
+       "teacher": "Мусоев Х.З.",
+       "room": "24",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы теории нформации",
+       "type": "LECTURE",
+       "teacher": "Мусоев Х.З.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Защита информации",
+       "type": "PRACTICE",
+       "teacher": "Бакиев С.З.",
+       "room": "27",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Методы тестирования и отладки программного обеспечения",
+       "type": "PRACTICE",
+       "teacher": "Джангибеков Дж.",
+       "room": "27",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Среда программирования С#",
+       "type": "LAB",
+       "teacher": "Холова Г.О.",
+       "room": "24",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Среда программирования С#",
+       "type": "PRACTICE",
+       "teacher": "Холова Г.О.",
+       "room": "42",
+       "week": "NUMERATOR"
+      }
+     ]
+    },
+    {
+     "id": "3-6",
+     "name": "09.03.01 Информатика - Б",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Защита информации",
+       "type": "LECTURE",
+       "teacher": "Бакиев С.З.",
+       "room": "44",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Система управления базами данных",
+       "type": "LECTURE",
+       "teacher": "Исмоилова Р.М.",
+       "room": "44",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "MONDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Имитационное моделирование",
+       "type": "LECTURE",
+       "teacher": "Холова Г.О.",
+       "room": "библ",
+       "week": "ALL"
+      },
+      {
+       "day": "MONDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Методы тестирования и отладки программного обеспечения",
+       "type": "LECTURE",
+       "teacher": "Джангибеков Дж.",
+       "room": "42",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Имитационное моделирование",
+       "type": "PRACTICE",
+       "teacher": "Холова Г.О.",
+       "room": "27",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Методы тестирования и отладки программного обеспечения",
+       "type": "PRACTICE",
+       "teacher": "Джангибеков Дж.",
+       "room": "23",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Экономика предприятия",
+       "type": "LECTURE",
+       "teacher": "Камалитдинов С.К.",
+       "room": "12",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Экономика предприятия",
+       "type": "PRACTICE",
+       "teacher": "Камалитдинов С.К.",
+       "room": "24",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Система управления базами данных",
+       "type": "PRACTICE",
+       "teacher": "Исмоилова Р.М.",
+       "room": "42",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Среда программирования",
+       "type": "PRACTICE",
+       "teacher": "Холова Г.О.",
+       "room": "23",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы теории нформации",
+       "type": "LECTURE",
+       "teacher": "Мусоев Х.З.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Среда программирования С#",
+       "type": "LAB",
+       "teacher": "Холова Г.О.",
+       "room": "24",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы теории информации",
+       "type": "LAB",
+       "teacher": "Мусоев Х.З.",
+       "room": "27",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Основы теории информации",
+       "type": "PRACTICE",
+       "teacher": "Мусоев Х.З.",
+       "room": "27",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Экономика предприятия",
+       "type": "LAB",
+       "teacher": "Юсупов Ф.С.",
+       "room": "27",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Защита информации",
+       "type": "PRACTICE",
+       "teacher": "Бакиев С.З.",
+       "room": "27",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Основы защиты информации",
+       "type": "LAB",
+       "teacher": "Мусоев Х.З.",
+       "room": "42",
+       "week": "DENOMINATOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "course": 4,
+   "groups": [
+    {
+     "id": "4-1",
+     "name": "38.03.01 Экономика - А",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "КНИР",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Рынок ценных бумаг",
+       "type": "LECTURE",
+       "teacher": "Шодибеки С.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Рынок ценных бумаг",
+       "type": "LAB",
+       "teacher": "Шодибеки С.",
+       "room": "66",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Рынок ценных бумаг",
+       "type": "PRACTICE",
+       "teacher": "Шодибеки С.",
+       "room": "66",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Новая экономика: цифровые бизнес модели и экосистемы",
+       "type": "LECTURE",
+       "teacher": "Рахматзода К.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Безопасность жизнедеятельности",
+       "type": "LECTURE",
+       "teacher": "Хакдод М.М.",
+       "room": "12",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Безопасность жизнедеятельности",
+       "type": "PRACTICE",
+       "teacher": "Хакдод М.М.",
+       "room": "12",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Новая экономика: цифровые бизнес модели и экосистемы",
+       "type": "PRACTICE",
+       "teacher": "Абдурахмонов С.А.",
+       "room": "66",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Управление проектами",
+       "type": "LECTURE",
+       "teacher": "Разыков Б.Х.",
+       "room": "66",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Финансовая безопасность",
+       "type": "PRACTICE",
+       "teacher": "Акрамзода Дж",
+       "room": "65",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Налоги и налогообложение",
+       "type": "LECTURE",
+       "teacher": "Салиева Х.Ш.",
+       "room": "66",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Финансовая безопасность",
+       "type": "LECTURE",
+       "teacher": "Акрамзода Дж",
+       "room": "66",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Налоги и налогообложение",
+       "type": "PRACTICE",
+       "teacher": "Салиева Х.Ш.",
+       "room": "66",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Управление проектами",
+       "type": "PRACTICE",
+       "teacher": "Разыков Б.Х.",
+       "room": "67",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Экономическая оценка инвестиций",
+       "type": "LECTURE",
+       "teacher": "Садриддинов М.И.",
+       "room": "67",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Экономическая оценка инвестиций",
+       "type": "PRACTICE",
+       "teacher": "Садриддинов М.И.",
+       "room": "67",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "4-2",
+     "name": "22.03.02 Металлургия - А (ТМС)",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "КНИР",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Вспомогательные процессы",
+       "type": "PRACTICE",
+       "teacher": "Азизуллоев Ё.Дж",
+       "room": "П2",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Флотационное обогащение",
+       "type": "PRACTICE",
+       "teacher": "Тураев Т.К.",
+       "room": "П1",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Вспомогательные процессы",
+       "type": "LECTURE",
+       "teacher": "Азизуллоев Ё.Дж",
+       "room": "12",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Проектирование обогатительных фабрик по перераобтке минерального сырья",
+       "type": "LECTURE",
+       "teacher": "Бобоев И.Р.",
+       "room": "12",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Флотационное обогащение",
+       "type": "LECTURE",
+       "teacher": "Тураев Т.К.",
+       "room": "П1",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Магнитные, электрические и специальные методы ТМС",
+       "type": "LECTURE",
+       "teacher": "Азизуллоев Ё.Дж",
+       "room": "П1",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Магнитные, электрические и специальные методы ТМС",
+       "type": "PRACTICE",
+       "teacher": "Азизуллоев Ё.Дж",
+       "room": "П1",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Магнитные, электрические и специальные методы ТМС",
+       "type": "LAB",
+       "teacher": "Азизуллоев Ё.Дж",
+       "room": "П1",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Проектирование обогатительных фабрик по перераобтке минерального сырья",
+       "type": "PRACTICE",
+       "teacher": "Бобоев И.Р.",
+       "room": "12",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Дуальное обучение",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "4-3",
+     "name": "22.03.02 Металлургия - Б (МЦМ)",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "КНИР",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Металлургия благородных металлов",
+       "type": "PRACTICE",
+       "teacher": "Файзуллоев У.Н.",
+       "room": "12",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Вспомогательные процессы",
+       "type": "PRACTICE",
+       "teacher": "Азизуллоев Ё.Дж",
+       "room": "12",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Вспомогательные процессы",
+       "type": "LECTURE",
+       "teacher": "Азизуллоев Ё.Дж",
+       "room": "12",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Металлургия алюминия",
+       "type": "LECTURE",
+       "teacher": "Сафиев А.Х.",
+       "room": "П2",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Проектирование горно-металлургических заводов и цехов",
+       "type": "PRACTICE",
+       "teacher": "Одиназода Б.Н.",
+       "room": "15",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Металлургия благородных металлов",
+       "type": "LECTURE",
+       "teacher": "Файзуллоев У.Н.",
+       "room": "14",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Проектирование горно-металлургических заводов и цехов",
+       "type": "LECTURE",
+       "teacher": "Одиназода Б.Н.",
+       "room": "12",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Металлургия алюминия",
+       "type": "LAB",
+       "teacher": "Сафиев А.Х.",
+       "room": "П2",
+       "week": "NUMERATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Металлургия алюминия",
+       "type": "PRACTICE",
+       "teacher": "Сафиев А.Х.",
+       "room": "П2",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура и спорт",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "ст",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Дуальное обучение",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "",
+       "week": "ALL"
+      }
+     ]
+    },
+    {
+     "id": "4-4",
+     "name": "09.03.01 Информатика - А",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "КНИР",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Проектирование автоматизированных информационных систем",
+       "type": "LECTURE",
+       "teacher": "Бакиев С.З.",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Математическое моделирование в производственных и производтсвенно-экономических системах",
+       "type": "PRACTICE",
+       "teacher": "Холова Г.О.",
+       "room": "27",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Программирование на языке Delphi",
+       "type": "LECTURE",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "библ",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Программирование на языке Delphi",
+       "type": "PRACTICE",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "23",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "Ст",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математическое моделирование в производственных и производтсвенно-экономических системах",
+       "type": "LECTURE",
+       "teacher": "Назаров А.Ш.",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Проектирование автоматизированных информационных систем",
+       "type": "LAB",
+       "teacher": "Бакиев С.З.",
+       "room": "24",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Технология разработки информационных Интернет-систем",
+       "type": "LECTURE",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Технология разработки информационных Интернет-систем",
+       "type": "PRACTICE",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "24",
+       "week": "NUMERATOR"
+      }
+     ]
+    },
+    {
+     "id": "4-5",
+     "name": "09.03.01 Информатика - Б",
+     "lessons": [
+      {
+       "day": "MONDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "КНИР",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Проектирование автоматизированных информационных систем",
+       "type": "LECTURE",
+       "teacher": "Бакиев С.З.",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "TUESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Программирование на языке Delphi",
+       "type": "PRACTICE",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "24",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "08:00",
+       "end": "09:20",
+       "subject": "Программирование на языке Delphi",
+       "type": "LECTURE",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "библ",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Проектирование автоматизированных информационных систем",
+       "type": "LAB",
+       "teacher": "Бакиев С.З.",
+       "room": "библ",
+       "week": "ALL"
+      },
+      {
+       "day": "WEDNESDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Физическая культура",
+       "type": "OTHER",
+       "teacher": "",
+       "room": "Ст",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Математическое моделирование в производственных и производтсвенно-экономических системах",
+       "type": "LECTURE",
+       "teacher": "Назаров А.Ш.",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "THURSDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Математическое моделирование в производственных и производтсвенно-экономических системах",
+       "type": "PRACTICE",
+       "teacher": "Холова Г.О.",
+       "room": "библ",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "09:30",
+       "end": "10:50",
+       "subject": "Технология разработки информационных Интернет-систем",
+       "type": "LECTURE",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "44",
+       "week": "ALL"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "11:00",
+       "end": "12:20",
+       "subject": "Технология разработки информационных Интернет-систем",
+       "type": "PRACTICE",
+       "teacher": "Джангибеков Дж.Ш.",
+       "room": "24",
+       "week": "DENOMINATOR"
+      },
+      {
+       "day": "FRIDAY",
+       "start": "12:30",
+       "end": "13:50",
+       "subject": "Финансовый менеджмент",
+       "type": "PRACTICE",
+       "teacher": "Разыков Б.Х.",
+       "room": "",
+       "week": "ALL"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
